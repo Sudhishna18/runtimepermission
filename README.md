@@ -29,8 +29,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the process of runtimepermission in android mobile devices”.
-Developed by:
-Registeration Number :
+Developed by: Sudhishna P
+Registeration Number : 212224040336
 */
 ```
 ### MainActivity.java
